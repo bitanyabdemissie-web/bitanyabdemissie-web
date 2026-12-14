@@ -1,37 +1,25 @@
-# Hi, I'm Bitanya
+# Hi, I'm Bitanya 👋
 
-Computer Engineering student at the University of Dubai, specializing in Artificial Intelligence, with interests in machine learning, data science, and research-driven problem-solving.
+Computer Engineering student at the **University of Dubai**, specialising in **Artificial Intelligence**.
+I'm interested in when machine learning models can be trusted — especially in medical and signal-processing applications.
 
-## Who am I?
+## 🔬 Research interests
+- **Explainable AI (XAI):** when do explanations reflect what a model actually relies on?
+- **Shortcut learning and distribution shift:** models that learn the dataset instead of the task
+- **Medical AI and signal processing:** speech, respiratory audio and health screening
 
-I am interested in the intersection of mathematics, data, and intelligent systems. I enjoy exploring datasets, experimenting with machine learning approaches, and investigating how computational methods can address real-world problems.
+## 📌 Featured project
+**[Sustained-vowel shortcut audit](https://github.com/bitanyabdemissie-web/Sustained-vowel-shortcut-audit)**
+Detecting a sustained "aah" in audio with LPC and MFCC features, evaluated speaker-independently.
+A model that looked ~99% accurate had learned the *silence around* the vowel, not the vowel itself —
+and SHAP and LIME didn't reveal it. Controlled tests did.
 
-My research interests include **Explainable AI (XAI), Trustworthy AI, and their applications in medical AI decision support and signal processing**. I also maintain an interest in software engineering, backend development, and building practical intelligent applications.
+## 🌱 Currently
+- Learning the mathematics behind attribution methods (SHAP, LIME) and why they can fail
+- Working on a research manuscript on geographic generalisation in satellite-based mangrove mapping
+- Building backend skills with Django
 
-## What am I currently working on?
-
-- Exploring machine learning approaches for classification and predictive modeling.
-- Developing skills in data analysis, feature engineering, and model evaluation.
-- Exploring audio signal processing and machine learning.
-- Strengthening my understanding of explainable and trustworthy AI.
-- Continuing to develop my backend development skills with Django.
-
-## Technical Skills & Tools
-
-- **Languages:** Python, Java, C++, SQL, HTML, CSS
-- **Machine Learning:** Scikit-learn, TensorFlow, PyTorch
-- **Data Science:** NumPy, pandas, Matplotlib
-- **Backend Development:** Django, SQLite
-- **Tools:** Git, GitHub, Jupyter Notebook
-
-## Research Interests
-
-- Machine Learning & Data Science
-- Explainable AI (XAI) & Model Interpretability
-- Trustworthy & Responsible AI
-- Medical AI & Signal Processing
-- Mathematical Foundations of Machine Learning
-
-## Currently Learning
-
-Deepening my knowledge of machine learning, data science, and research methodologies while exploring the development of reliable and interpretable AI systems.
+## 🛠️ Tools
+**Languages:** Python, Java, C++, SQL
+**ML & data:** scikit-learn, PyTorch, TensorFlow, NumPy, pandas, Matplotlib, librosa, SHAP
+**Other:** Django, SQLite, Git, Jupyter
