@@ -21,5 +21,7 @@ and SHAP and LIME didn't reveal it. Controlled tests did.
 
 ## 🛠️ Tools
 **Languages:** Python, Java, C++, SQL
+
 **ML & data:** scikit-learn, PyTorch, TensorFlow, NumPy, pandas, Matplotlib, librosa, SHAP
+
 **Other:** Django, SQLite, Git, Jupyter
