@@ -17,7 +17,6 @@ and SHAP and LIME didn't reveal it. Controlled tests did.
 ## 🌱 Currently
 - Learning the mathematics behind attribution methods (SHAP, LIME) and why they can fail
 - Working on a research manuscript on geographic generalisation in satellite-based mangrove mapping
-- Building backend skills with Django
 
 ## 🛠️ Tools
 **Languages:** Python, Java, C++, SQL
